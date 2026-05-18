@@ -12,4 +12,6 @@ This repository contains a Playwright + TypeScript end-to-end test suite for the
 
 - `npm test`
 
+When adding new tests, include a unique test ID in the title using the `JT-xxx` format (for example: `JT-006 — should verify ...`).
+
 The test suite is configured to run on Chromium, Firefox, and WebKit.
